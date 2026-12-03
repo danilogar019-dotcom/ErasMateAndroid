@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen_pantalla">16dp</dimen>
+    <dimen name="espacio_pequeno">8dp</dimen>
+    <dimen name="espacio_medio">16dp</dimen>
+    <dimen name="espacio_grande">32dp</dimen>
+    <dimen name="texto_titulo">22sp</dimen>
+    <!-- Hueco al final de la lista para que el botón "Nuevo lugar" no tape la última tarjeta -->
+    <dimen name="hueco_boton_flotante">80dp</dimen>
+</resources>

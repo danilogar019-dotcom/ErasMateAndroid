@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">ErasMate</string>
+
+    <!-- Login -->
+    <string name="login_subtitulo">Tu guía para vivir tu Erasmus</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="entrar">Entrar</string>
+    <string name="sesion_caducada">Tu sesión ha caducado. Vuelve a iniciar sesión.</string>
+
+    <!-- Lista de lugares -->
+    <string name="saludo">Hola, %1$s</string>
+    <string name="cerrar_sesion">Salir</string>
+    <string name="hint_buscar">Buscar lugares</string>
+    <string name="buscar">Buscar</string>
+    <string name="mis_favoritos">Mis favoritos</string>
+    <string name="nuevo_lugar">Nuevo lugar</string>
+    <string name="lista_vacia">No hay lugares que mostrar</string>
+    <string name="favorito">Favorito</string>
+    <string name="editar">Editar</string>
+    <string name="borrar">Borrar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="borrar_titulo">Borrar lugar</string>
+    <string name="borrar_mensaje">¿Seguro que quieres borrar «%1$s»? No se puede deshacer.</string>
+    <string name="precio_formato">%1$.2f €</string>
+    <string name="precio_gratis">Gratis</string>
+    <string name="precio_desconocido">Precio no indicado</string>
+
+    <!-- Formulario de lugar -->
+    <string name="titulo_nuevo_lugar">Nuevo lugar</string>
+    <string name="titulo_editar_lugar">Editar lugar</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_precio">Precio aproximado (€)</string>
+    <string name="label_ciudad">Ciudad</string>
+    <string name="label_categoria">Categoría</string>
+    <string name="guardar">Guardar</string>
+    <string name="lugar_guardado">Lugar guardado</string>
+
+    <!-- Favoritos (Compose) -->
+    <string name="favoritos_titulo">Mis favoritos</string>
+    <string name="favoritos_vacio">Todavía no tienes favoritos. Añádelos desde la lista de lugares.</string>
+    <string name="volver">Volver</string>
+    <string name="quitar">Quitar</string>
+    <string name="quitar_titulo">Quitar de favoritos</string>
+    <string name="quitar_mensaje">¿Quitar «%1$s» de tus favoritos?</string>
+</resources>

@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ErasMate" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Colores de ErasMate -->
+        <item name="colorPrimary">@color/azul_principal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/coral</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorError">@color/rojo_error</item>
+    </style>
+</resources>
